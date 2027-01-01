@@ -1,0 +1,340 @@
+/* Universal Selector */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(245, 248, 250);
+    color: rgb(40, 40, 40);
+}
+
+
+/* Header Section */
+
+header {
+    background-color: rgb(20, 50, 75);
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 18px;
+    font-size: 30px;
+}
+
+
+/* Navigation */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: rgb(255, 190, 80);
+}
+
+
+/* Home Section */
+
+#home {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("back.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.home-content {
+    max-width: 750px;
+    padding: 20px;
+}
+
+.home-content h2 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.home-content h3 {
+    color: rgb(255, 200, 100);
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background-color: rgb(255, 140, 50);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background-color: rgb(210, 90, 20);
+}
+
+
+/* Common Sections */
+
+section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: rgb(20, 70, 100);
+    margin-bottom: 25px;
+}
+
+
+/* About Section */
+
+#about p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* Destination and Packages */
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+/* Destination Cards */
+
+.destination {
+    background-color: white;
+    width: 220px;
+    padding-bottom: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 10px
+    rgba(0, 0, 0, 0.1);
+}
+
+.destination img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.destination h3 {
+    margin: 12px;
+    color: rgb(20, 70, 100);
+}
+
+.destination p {
+    padding: 0 10px;
+    line-height: 1.5;
+}
+
+
+/* Package Cards */
+
+.package {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 10px
+    rgba(0, 0, 0, 0.1);
+}
+
+.package h3 {
+    color: rgb(20, 70, 100);
+    margin-bottom: 15px;
+}
+
+.package h2 {
+    color: rgb(230, 110, 30);
+}
+
+.package p {
+    margin: 12px;
+}
+
+
+/* Gallery Section */
+
+#gallery img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* Contact Section */
+
+#contact {
+    text-align: center;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 25px auto;
+
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-top: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    margin-top: 8px;
+
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    background-color: rgb(20, 70, 100);
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: rgb(255, 140, 50);
+}
+
+
+/* Success Popup */
+
+#success {
+    display: none;
+}
+
+#success:target {
+    display: flex;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.7);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+
+/* Popup Box */
+
+.popup-box {
+    background-color: white;
+
+    width: 400px;
+    max-width: 90%;
+
+    padding: 35px;
+
+    text-align: center;
+
+    border-radius: 12px;
+}
+
+.popup-box h2 {
+    color: rgb(30, 180, 90);
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.popup-box h3 {
+    color: rgb(20, 70, 100);
+    margin-bottom: 15px;
+}
+
+.popup-box p {
+    margin-bottom: 25px;
+}
+
+
+/* Footer Section */
+
+footer {
+    background-color: rgb(20, 50, 75);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .home-content h2 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+
+    .destination,
+    .package {
+        width: 100%;
+    }
+
+}
